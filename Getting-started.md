@@ -30,16 +30,21 @@ the series' details, you can also put a `ComicInfo.xml` there.
 
 ## Add sources with extensions
 
-Extensions let Himon read from other places, such as your own comic server. Mihon extensions work too.
+Extensions let Himon read from other places, such as your own comic server. They have to be made for Himon, so Mihon
+extensions don't work.
 
 1. Install an extension from **Browse → Extensions**. [Himon's own extensions](https://github.com/allanabiud/himon-extensions)
    for comic servers are already listed there. For others, add their store in **Settings → Browse → Extension stores**
    or install their APK.
 2. If the extension is shown as untrusted in **Browse → Extensions**, trust it.
-3. If it needs setting up, like a server's address, open its settings from the same list.
+3. If it needs setting up, like a server's address, open its settings from the same list. **Check connection** tells
+   whether it works.
 4. Open the source in **Browse → Sources**, find a series and add it to your library.
 
 Some server extensions also sync your reading progress. Each extension's own page explains what it supports.
+
+To write your own, see the guide in the
+[himon-extensions](https://github.com/allanabiud/himon-extensions#writing-an-extension) repo.
 
 An extension can run any code inside the app, so only add stores and trust extensions from people you trust.
 
@@ -47,8 +52,8 @@ An extension can run any code inside the app, so only add stores and trust exten
 
 - **Covers:** open the filter button on a series page, then **Display**, to switch between the cover grid and the list
   and to choose the covers per row. **Set as default** in its menu applies your choices to other series.
-- **Reading direction:** pages go left to right. Change it for one series from the reader, or for all of them in
-  **Settings → Reader**.
+- **Reading direction:** pages go left to right, except for series marked as manga. Change it for one series from the
+  reader, or for all of them in **Settings → Reader**.
 - **Backups:** turn on automatic backups in **Settings → Data and storage**.
 
 Something not working? See [Help](Help).

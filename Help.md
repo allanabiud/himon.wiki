@@ -11,7 +11,8 @@ New to Himon? Start with [Getting started](Getting-started).
 Himon takes issue numbers from the file's `ComicInfo.xml` or the server's metadata, and otherwise guesses from the
 name. Tag the comic from Metron or ComicVine, then refresh the series.
 
-"Missing issues" only means there is a gap between the numbers Himon found. It doesn't know what was published.
+"Missing issues" only means there is a gap between the numbers Himon found. Annuals, specials and collections don't
+count. When the metadata has the number of published issues, the series page shows it, like "12 of 54 issues".
 
 ## A server can't be reached
 
@@ -32,7 +33,8 @@ Syncing with a server needs an extension that supports it.
 
 ## An extension doesn't load
 
-It has to be trusted in **Browse → Extensions**. If it still doesn't load, install its latest version.
+It has to be trusted in **Browse → Extensions**. If it still doesn't load, update both Himon and the extension. Mihon
+extensions don't work in Himon.
 
 ## Cloudflare problems
 
