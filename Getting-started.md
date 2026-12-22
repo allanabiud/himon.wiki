@@ -4,7 +4,8 @@ server.
 ## Choose a storage folder
 
 On the first launch, Himon asks for a folder. Create one just for Himon, for example `Himon`. It keeps downloads,
-automatic backups and your local comics there. You can change it later in **Settings → Data and storage**.
+automatic backups and your local comics there. You can change it later in **Settings → Data and storage**. That doesn't
+move your files, so move them to the new folder yourself.
 
 ## Add comics from your device
 
@@ -24,8 +25,8 @@ CBZ, CBR, CB7, CBT and EPUB files work, as do ZIP, RAR, 7Z and TAR archives and 
 don't. Titles, issue numbers and other details come from the `ComicInfo.xml` inside a file when it has one, so comics
 tagged from Metron or ComicVine are recognized best.
 
-Mihon's [local source guide](https://mihon.app/docs/guides/local-source/) covers custom covers and details, and applies
-to Himon too.
+A series uses the cover of its first issue. To use another one, put an image named `cover.jpg` in the series' folder. For
+the series' details, you can also put a `ComicInfo.xml` there.
 
 ## Add sources with extensions
 

@@ -34,16 +34,37 @@ Syncing with a server needs an extension that supports it.
 
 It has to be trusted in **Browse → Extensions**. If it still doesn't load, install its latest version.
 
-## More guides
+## Cloudflare problems
 
-Himon is based on Mihon, and these guides from Mihon's site still apply:
+Some sites check that you're not a robot, and their sources stop working until you pass.
 
-- [Storage](https://mihon.app/docs/faq/storage)
-- [Local source](https://mihon.app/docs/guides/local-source/)
-- [Cloudflare problems](https://mihon.app/docs/guides/troubleshooting/#cloudflare)
-- [Moving series to another source](https://mihon.app/docs/guides/source-migration)
+1. Open the source and choose **WebView**.
+2. Wait for the check, or complete it, until the site itself shows up. Then go back and try again.
+3. If the check keeps coming back, update Android System WebView and Chrome from the Play Store.
+4. Still stuck? In **Settings → Advanced**, clear the cookies and reset the default user agent string, then start over.
 
-Menus can differ, as Himon has changed since.
+A VPN can also trigger these checks.
+
+## Large updates
+
+Himon warns you when it's about to update or download a lot from one source. Many requests at once can overload a site, and
+it may block you for a while. Large updates also take longer and use more battery.
+
+- In **Settings → Library**, update less often, or leave out categories you don't follow.
+- Use **Smart update** there to skip series you don't need to check.
+- Download a few issues at a time.
+
+This doesn't matter much for a server of your own.
+
+## Move series to another source
+
+1. Install the extension of the new source and set it up.
+2. Open **Browse → Migrate** and choose the source you're moving from, then a series. For a single series, you can also use
+   **Migrate** in the menu of its page.
+3. Choose the sources to search and what to bring along, like categories and what you've read.
+4. Check that the match is the right series, then choose **Migrate** to replace the old one, or **Copy** to keep both.
+
+What you've read is matched by issue number, so check it afterwards if the sources number issues differently.
 
 ## Report a problem
 
