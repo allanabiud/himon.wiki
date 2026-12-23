@@ -50,7 +50,7 @@ An extension can run any code inside the app, so only add stores and trust exten
 
 ## Make it yours
 
-- **Covers:** open the filter button on a series page, then **Display**, to switch between the cover grid and the list
+- **Covers:** open the filter button on a series page, then **Display**, to switch between the cover grids and the list
   and to choose the covers per row. **Set as default** in its menu applies your choices to other series.
 - **Reading direction:** pages go left to right, except for series marked as manga. Change it for one series from the
   reader, or for all of them in **Settings → Reader**.
