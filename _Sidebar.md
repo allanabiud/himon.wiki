@@ -2,4 +2,3 @@
 - [Getting started](Getting-started)
 - [Help](Help)
 - [YACReader](YACReader)
-- [Extensions](https://github.com/allanabiud/himon-extensions)

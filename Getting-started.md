@@ -1,5 +1,4 @@
-Himon reads comics from two places: files on your device, and sources added by extensions, such as your own comic
-server.
+Himon reads comics from two places: files on your device, and your own comic server.
 
 ## Choose a storage folder
 
@@ -28,25 +27,23 @@ tagged from Metron or ComicVine are recognized best.
 A series uses the cover of its first issue. To use another one, put an image named `cover.jpg` in the series' folder. For
 the series' details, you can also put a `ComicInfo.xml` there.
 
-## Add sources with extensions
+Comics in another folder, such as one on an SD card, don't have to be moved. Open **Browse → Add source → Folder** and
+choose the folder that has the series' folders in it.
 
-Extensions let Himon read from other places, such as your own comic server. They have to be made for Himon, so Mihon
-extensions don't work.
+## Open a single file
 
-1. Install an extension from **Browse → Extensions**. [Himon's own extensions](https://github.com/allanabiud/himon-extensions)
-   for comic servers are already listed there. For others, add their store in **Settings → Browse → Extension stores**
-   or install their APK.
-2. If the extension is shown as untrusted in **Browse → Extensions**, trust it.
-3. If it needs setting up, like a server's address, open its settings from the same list. **Check connection** tells
-   whether it works.
-4. Open the source in **Browse → Sources**, find a series and add it to your library.
+Open a CBZ, CBR, CB7, CBT or EPUB file from your file manager and choose Himon to read it right away. Nothing is saved
+about it: it isn't added to your library or history, and it starts from the first page next time.
 
-Some server extensions also sync your reading progress. Each extension's own page explains what it supports.
+## Add your comic server
 
-To write your own, see the guide in the
-[himon-extensions](https://github.com/allanabiud/himon-extensions#writing-an-extension) repo.
+1. Open **Browse → Add source** and choose the kind of server. So far that's [YACReader](YACReader).
+2. Enter its address. **Check connection** tells whether Himon can reach it.
+3. Choose a name and an icon if you like, then **Add**.
+4. Open the server in **Browse**, find a series and add it to your library.
 
-An extension can run any code inside the app, so only add stores and trust extensions from people you trust.
+You can add as many servers as you want. Tap and hold one to pin, change or remove it. Removing a server doesn't remove
+its series from your library.
 
 ## Make it yours
 
@@ -54,6 +51,7 @@ An extension can run any code inside the app, so only add stores and trust exten
   and to choose the covers per row. **Set as default** in its menu applies your choices to other series.
 - **Reading direction:** pages go left to right, except for series marked as manga. Change it for one series from the
   reader, or for all of them in **Settings → Reader**.
+- **Two pages side by side:** turn it on for wide screens in the reader's options, or in **Settings → Reader**.
 - **Backups:** turn on automatic backups in **Settings → Data and storage**.
 
 Something not working? See [Help](Help).

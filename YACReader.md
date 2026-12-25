@@ -1,12 +1,12 @@
-The YACReader extension reads comics from your own YACReaderLibrary server and keeps your progress in sync.
+Himon reads comics from your own YACReaderLibrary server and keeps your progress in sync.
 
 ## Setting it up
 
 You need YACReaderLibrary 10.6 or newer with its server turned on, and a device on the same network.
 
-1. In Himon, open **Browse → Extensions** and install YACReader.
-2. Open its settings and enter the **Server address** shown in YACReaderLibrary's server settings, like `192.168.1.10:8080`. **Check connection** tells whether Himon can reach it.
-3. Open **Browse → Sources → YACReader** and add the series you want to your library.
+1. In Himon, open **Browse → Add source** and choose **YACReader**.
+2. Enter the address shown in YACReaderLibrary's server settings, like `192.168.1.10:8080`. **Check connection** tells whether Himon can reach it.
+3. Tap **Add**, then open the server in **Browse** and add the series you want to your library.
 
 YACReaderLibrary has no login, so don't open its server to the internet. Use a VPN to read away from home.
 
@@ -34,5 +34,5 @@ Publishers, creators, characters, teams, release dates and issue counts come fro
 
 ## Problems
 
-- **New comics don't show up:** tap **Scan for new comics** in the extension's settings, then refresh the series in Himon.
+- **New comics don't show up:** tap and hold the server in **Browse** and choose **Scan for new comics**, then refresh the series in Himon.
 - **The server can't be reached:** open its address in the phone's browser. If that fails too, check the network and the computer's firewall.

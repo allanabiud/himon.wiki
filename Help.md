@@ -20,47 +20,18 @@ count. When the metadata has the number of published issues, the series page sho
 2. Open its address in your phone's browser. If it doesn't load there either, the problem is the network or the
    computer's firewall.
 3. If the server is at home, make sure the phone is on the same network, and not on a guest Wi-Fi.
-4. Compare the address with the one in the extension's settings. A computer's address can change after a restart,
+4. Compare the address with the one in Himon: tap and hold the server in **Browse**, then **Edit**. A computer's address can change after a restart,
    unless your router reserves it.
 
 ## Reading progress isn't synced
-
-Syncing with a server needs an extension that supports it.
 
 - Refresh the series to get progress from the server.
 - Progress made offline is sent when the server can be reached again.
 - Marking an issue as unread elsewhere doesn't change it in Himon. Mark it as unread in Himon instead.
 
-## An extension doesn't load
-
-It has to be trusted in **Browse → Extensions**. If it still doesn't load, update both Himon and the extension. Mihon
-extensions don't work in Himon.
-
-## Cloudflare problems
-
-Some sites check that you're not a robot, and their sources stop working until you pass.
-
-1. Open the source and choose **WebView**.
-2. Wait for the check, or complete it, until the site itself shows up. Then go back and try again.
-3. If the check keeps coming back, update Android System WebView and Chrome from the Play Store.
-4. Still stuck? In **Settings → Advanced**, clear the cookies and reset the default user agent string, then start over.
-
-A VPN can also trigger these checks.
-
-## Large updates
-
-Himon warns you when it's about to update or download a lot from one source. Many requests at once can overload a site, and
-it may block you for a while. Large updates also take longer and use more battery.
-
-- In **Settings → Library**, update less often, or leave out categories you don't follow.
-- Use **Smart update** there to skip series you don't need to check.
-- Download a few issues at a time.
-
-This doesn't matter much for a server of your own.
-
 ## Move series to another source
 
-1. Install the extension of the new source and set it up.
+1. Add the new source in **Browse → Add source**.
 2. Open **Browse → Migrate** and choose the source you're moving from, then a series. For a single series, you can also use
    **Migrate** in the menu of its page.
 3. Choose the sources to search and what to bring along, like categories and what you've read.
