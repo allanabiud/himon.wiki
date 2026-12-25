@@ -2,3 +2,4 @@
 - [Getting started](Getting-started)
 - [Help](Help)
 - [YACReader](YACReader)
+- [Guided reading](Guided-reading)

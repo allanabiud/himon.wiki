@@ -38,7 +38,7 @@ about it: it isn't added to your library or history, and it starts from the firs
 ## Add your comic server
 
 1. Open **Browse → Add source** and choose the kind of server. So far that's [YACReader](YACReader).
-2. Enter its address. **Check connection** tells whether Himon can reach it.
+2. Scan the server's QR code or enter its address. **Check connection** tells whether Himon can reach it.
 3. Choose a name and an icon if you like, then **Add**.
 4. Open the server in **Browse**, find a series and add it to your library.
 
@@ -51,6 +51,7 @@ its series from your library.
   and to choose the covers per row. **Set as default** in its menu applies your choices to other series.
 - **Reading direction:** pages go left to right, except for series marked as manga. Change it for one series from the
   reader, or for all of them in **Settings → Reader**.
+- **Panel by panel:** let Himon zoom in on one panel after the other. See [Guided reading](Guided-reading).
 - **Two pages side by side:** turn it on for wide screens in the reader's options, or in **Settings → Reader**.
 - **Backups:** turn on automatic backups in **Settings → Data and storage**.
 
